@@ -1,0 +1,49 @@
+.contact-container {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #5f72be, #9b23ea);
+}
+
+.contact-box {
+  background: white;
+  padding: 40px;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.contact-box h2 {
+  margin-bottom: 25px;
+}
+
+.contact-box input,
+.contact-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-box textarea {
+  resize: none;
+  height: 100px;
+}
+
+.contact-box button {
+  width: 100%;
+  padding: 10px;
+  background: #5f72be;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-box button:hover {
+  background: #4e5dbb;
+}
