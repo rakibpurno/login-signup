@@ -1,35 +1,63 @@
-.contact-container {
-  height: 90vh;
+/* Full page container */
+.home-container {
+  height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(to right, #5f72be, #9b23ea);
+
+  background: linear-gradient(to right, #5F72BE, #9b23ea);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.contact-box {
+
+/* White box */
+.home-content {
   background: white;
-  padding: 40px;
-  width: 450px;
+  padding: 50px;
+  width: 500px;
   border-radius: 12px;
-  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
-}
-
-.contact-box h2 {
   text-align: center;
-  margin-bottom: 30px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
 }
 
-.contact-item {
-  margin-bottom: 20px;
-}
 
-.contact-item strong {
-  display: block;
-  margin-bottom: 5px;
-  color: #5f72be;
-}
-
-.contact-item p {
-  margin: 0;
+/* Heading */
+.home-content h1 {
+  margin-bottom: 15px;
   color: #333;
+}
+
+
+/* Paragraph */
+.home-content p {
+  margin-bottom: 30px;
+  color: #666;
+  line-height: 1.6;
+}
+
+
+/* Button */
+.home-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: linear-gradient(to right, #5F72BE, #9b23ea);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+
+/* Hover effect */
+.home-btn:hover {
+
+  transform: scale(1.05);
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+
 }
