@@ -1,49 +1,52 @@
+/* Full page container */
 .contact-container {
-  height: 90vh;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(to right, #5f72be, #9b23ea);
+  background: linear-gradient(to right, #5F72BE, #9b23ea);
+  font-family: Arial, sans-serif;
+  padding: 20px;
 }
 
+/* Card box */
 .contact-box {
-  background: white;
-  padding: 40px;
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
   width: 400px;
-  border-radius: 10px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
-  text-align: center;
+  max-width: 100%;
 }
 
+/* Title */
 .contact-box h2 {
+  text-align: center;
+  color: #333;
   margin-bottom: 25px;
 }
 
-.contact-box input,
-.contact-box textarea {
-  width: 100%;
-  padding: 10px;
-  margin-bottom: 15px;
-  border-radius: 6px;
-  border: 1px solid #ccc;
+/* Contact item */
+.contact-item {
+  margin-bottom: 20px;
 }
 
-.contact-box textarea {
-  resize: none;
-  height: 100px;
+.contact-item strong {
+  display: block;
+  color: #6a11cb;
+  font-weight: bold;
+  margin-bottom: 5px;
 }
 
-.contact-box button {
-  width: 100%;
-  padding: 10px;
-  background: #5f72be;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: 0.3s;
+.contact-item p {
+  margin: 0;
+  color: #555;
+  line-height: 1.5;
 }
 
-.contact-box button:hover {
-  background: #4e5dbb;
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .contact-box {
+    padding: 30px 20px;
+  }
 }

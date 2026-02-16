@@ -1,4 +1,3 @@
-
 import React from 'react';
 import './Home.css';
 import { Link } from 'react-router-dom';
@@ -6,7 +5,6 @@ import { Link } from 'react-router-dom';
 const Home = () => {
   return (
     <div className="home-container">
-
       <div className="home-content">
         <h1>Welcome to MyWebsite</h1>
         <p>
@@ -18,7 +16,6 @@ const Home = () => {
           Get Started
         </Link>
       </div>
-
     </div>
   );
 };
